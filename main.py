@@ -1,10 +1,14 @@
-"""Funniest One-Line Alarm Clock Review (v1 draft)."""
+"""Funniest One-Line Alarm Clock Review.
+
+Final (v2): review-blurb voice, the denial stamp lands last;
+91 of 140 characters.
+"""
 
 import os
 
 TEXT = (
-    "5/5 stars: Terrifying metallic banshee that screams at dawn to "
-    "remind me my dreams were lies."
+    "Five stars: a metallic banshee that screams at dawn to announce "
+    "my dreams have been denied."
 )
 
 LIMIT = 140
